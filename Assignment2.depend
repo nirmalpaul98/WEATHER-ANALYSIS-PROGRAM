@@ -1,0 +1,416 @@
+# depslib dependency file v1.0
+1730530355 source:c:\users\hello\desktop\ict283\assignment and lab\assignment2\date.cpp
+	"Date.h"
+
+1731031128 c:\users\hello\desktop\ict283\assignment and lab\assignment2\date.h
+	<iostream>
+	<string>
+
+1730910587 source:c:\users\hello\desktop\ict283\assignment and lab\assignment2\time.cpp
+	"Time.h"
+
+1731031128 c:\users\hello\desktop\ict283\assignment and lab\assignment2\time.h
+	<iostream>
+	<string>
+	<iomanip>
+
+1730910587 source:c:\users\hello\desktop\ict283\assignment and lab\assignment2\weatherdata.cpp
+	"WeatherData.h"
+
+1731033234 c:\users\hello\desktop\ict283\assignment and lab\assignment2\weatherdata.h
+	"Date.h"
+	"Time.h"
+	"Vector.h"
+
+1731033234 c:\users\hello\desktop\ict283\assignment and lab\assignment2\vector.h
+	<vector>
+
+1731055763 source:c:\users\hello\desktop\ict283\assignment and lab\assignment2\weatherutilities.cpp
+	"WeatherUtilities.h"
+
+1731062319 c:\users\hello\desktop\ict283\assignment and lab\assignment2\weatherutilities.h
+	"WeatherData.h"
+	"Vector.h"
+	"Map.h"
+	"Bst.h"
+	<fstream>
+	<sstream>
+	<cmath>
+	<string>
+
+1731056034 source:c:\users\hello\desktop\ict283\assignment and lab\assignment2\weathermenu.cpp
+	"WeatherMenu.h"
+
+1731033234 c:\users\hello\desktop\ict283\assignment and lab\assignment2\weathermenu.h
+	"WeatherUtilities.h"
+	<iostream>
+	<iomanip>
+	<fstream>
+	<string>
+
+1731048230 source:c:\users\hello\desktop\ict283\assignment and lab\assignment2\main.cpp
+	"WeatherMenu.h"
+	"WeatherUtilities.h"
+
+1731033234 c:\users\hello\desktop\ict283\assignment and lab\assignment2\map.h
+	<map>
+
+1731033233 c:\users\hello\desktop\ict283\assignment and lab\assignment2\bst.h
+	<iostream>
+
+1730476979 source:c:\users\hello\desktop\ict283\assignment and lab\assignment2\bsttest.cpp
+	"Bst.h"
+
+1730530439 source:c:\users\hello\desktop\ict283\assignment and lab\assignment2\timetest.cpp
+	"Time.h"
+	<iostream>
+
+1730531240 source:c:\users\hello\desktop\ict283\assignment and lab\assignment2\weatherdatatest.cpp
+	<iostream>
+	"WeatherData.h"
+	"Date.h"
+	"Time.h"
+
+1730530355 source:c:\users\hello\desktop\ict283_assignment2\assignment2\date.cpp
+	"Date.h"
+
+1731066717 c:\users\hello\desktop\ict283_assignment2\assignment2\date.h
+	<iostream>
+	<string>
+
+1731048230 source:c:\users\hello\desktop\ict283_assignment2\assignment2\main.cpp
+	"WeatherMenu.h"
+	"WeatherUtilities.h"
+
+1731066717 c:\users\hello\desktop\ict283_assignment2\assignment2\weathermenu.h
+	"WeatherUtilities.h"
+	<iostream>
+	<iomanip>
+	<fstream>
+	<string>
+
+1731062319 c:\users\hello\desktop\ict283_assignment2\assignment2\weatherutilities.h
+	"WeatherData.h"
+	"Vector.h"
+	"Map.h"
+	"Bst.h"
+	<fstream>
+	<sstream>
+	<cmath>
+	<string>
+
+1731066717 c:\users\hello\desktop\ict283_assignment2\assignment2\weatherdata.h
+	"Date.h"
+	"Time.h"
+	"Vector.h"
+
+1731066717 c:\users\hello\desktop\ict283_assignment2\assignment2\time.h
+	<iostream>
+	<string>
+	<iomanip>
+
+1731066717 c:\users\hello\desktop\ict283_assignment2\assignment2\vector.h
+	<vector>
+
+1731066717 c:\users\hello\desktop\ict283_assignment2\assignment2\map.h
+	<map>
+
+1731066717 c:\users\hello\desktop\ict283_assignment2\assignment2\bst.h
+	<iostream>
+
+1730910587 source:c:\users\hello\desktop\ict283_assignment2\assignment2\time.cpp
+	"Time.h"
+
+1730910587 source:c:\users\hello\desktop\ict283_assignment2\assignment2\weatherdata.cpp
+	"WeatherData.h"
+
+1731056034 source:c:\users\hello\desktop\ict283_assignment2\assignment2\weathermenu.cpp
+	"WeatherMenu.h"
+
+1731062319 source:c:\users\hello\desktop\ict283_assignment2\assignment2\weatherutilities.cpp
+	"WeatherUtilities.h"
+
+1731286428 source:c:\users\hello\desktop\ict283\assignment and lab\ict283_assignment2_jeremy_chong_35467952\ict283_assignment2\assignment2\date.cpp
+	"Date.h"
+
+1731286428 c:\users\hello\desktop\ict283\assignment and lab\ict283_assignment2_jeremy_chong_35467952\ict283_assignment2\assignment2\date.h
+	<iostream>
+	<string>
+
+1731286582 source:c:\users\hello\desktop\ict283\assignment and lab\ict283_assignment2_jeremy_chong_35467952\ict283_assignment2\assignment2\main.cpp
+	"WeatherMenu.h"
+
+1731286428 c:\users\hello\desktop\ict283\assignment and lab\ict283_assignment2_jeremy_chong_35467952\ict283_assignment2\assignment2\weathermenu.h
+	"WeatherUtilities.h"
+	<iostream>
+	<iomanip>
+	<fstream>
+	<string>
+
+1731286428 c:\users\hello\desktop\ict283\assignment and lab\ict283_assignment2_jeremy_chong_35467952\ict283_assignment2\assignment2\weatherutilities.h
+	"WeatherData.h"
+	"Vector.h"
+	"Map.h"
+	"Bst.h"
+	<fstream>
+	<sstream>
+	<cmath>
+	<string>
+
+1731286428 c:\users\hello\desktop\ict283\assignment and lab\ict283_assignment2_jeremy_chong_35467952\ict283_assignment2\assignment2\weatherdata.h
+	"Date.h"
+	"Time.h"
+	"Vector.h"
+
+1731286428 c:\users\hello\desktop\ict283\assignment and lab\ict283_assignment2_jeremy_chong_35467952\ict283_assignment2\assignment2\time.h
+	<iostream>
+	<string>
+	<iomanip>
+
+1731286428 c:\users\hello\desktop\ict283\assignment and lab\ict283_assignment2_jeremy_chong_35467952\ict283_assignment2\assignment2\vector.h
+	<vector>
+
+1731286428 c:\users\hello\desktop\ict283\assignment and lab\ict283_assignment2_jeremy_chong_35467952\ict283_assignment2\assignment2\map.h
+	<map>
+
+1731286427 c:\users\hello\desktop\ict283\assignment and lab\ict283_assignment2_jeremy_chong_35467952\ict283_assignment2\assignment2\bst.h
+	<iostream>
+
+1731286428 source:c:\users\hello\desktop\ict283\assignment and lab\ict283_assignment2_jeremy_chong_35467952\ict283_assignment2\assignment2\time.cpp
+	"Time.h"
+
+1731286428 source:c:\users\hello\desktop\ict283\assignment and lab\ict283_assignment2_jeremy_chong_35467952\ict283_assignment2\assignment2\weatherdata.cpp
+	"WeatherData.h"
+
+1731287219 source:c:\users\hello\desktop\ict283\assignment and lab\ict283_assignment2_jeremy_chong_35467952\ict283_assignment2\assignment2\weathermenu.cpp
+	"WeatherMenu.h"
+
+1731299169 source:c:\users\hello\desktop\ict283\assignment and lab\ict283_assignment2_jeremy_chong_35467952\ict283_assignment2\assignment2\weatherutilities.cpp
+	"WeatherUtilities.h"
+
+1731286428 source:c:\users\hello\desktop\ict283_assignment2_jeremy_chong_35467952\ict283_assignment2\assignment2\date.cpp
+	"Date.h"
+
+1731286428 c:\users\hello\desktop\ict283_assignment2_jeremy_chong_35467952\ict283_assignment2\assignment2\date.h
+	<iostream>
+	<string>
+
+1731286428 source:c:\users\hello\desktop\ict283_assignment2_jeremy_chong_35467952\ict283_assignment2\assignment2\time.cpp
+	"Time.h"
+
+1731286428 c:\users\hello\desktop\ict283_assignment2_jeremy_chong_35467952\ict283_assignment2\assignment2\time.h
+	<iostream>
+	<string>
+	<iomanip>
+
+1731286428 source:c:\users\hello\desktop\ict283_assignment2_jeremy_chong_35467952\ict283_assignment2\assignment2\weatherdata.cpp
+	"WeatherData.h"
+
+1731286428 c:\users\hello\desktop\ict283_assignment2_jeremy_chong_35467952\ict283_assignment2\assignment2\weatherdata.h
+	"Date.h"
+	"Time.h"
+	"Vector.h"
+
+1731286428 c:\users\hello\desktop\ict283_assignment2_jeremy_chong_35467952\ict283_assignment2\assignment2\vector.h
+	<vector>
+
+1731286428 source:c:\users\hello\desktop\ict283_assignment2_jeremy_chong_35467952\ict283_assignment2\assignment2\weathermenu.cpp
+	"WeatherMenu.h"
+
+1731286428 c:\users\hello\desktop\ict283_assignment2_jeremy_chong_35467952\ict283_assignment2\assignment2\weathermenu.h
+	"WeatherUtilities.h"
+	<iostream>
+	<iomanip>
+	<fstream>
+	<string>
+
+1731286428 c:\users\hello\desktop\ict283_assignment2_jeremy_chong_35467952\ict283_assignment2\assignment2\weatherutilities.h
+	"WeatherData.h"
+	"Vector.h"
+	"Map.h"
+	"Bst.h"
+	<fstream>
+	<sstream>
+	<cmath>
+	<string>
+
+1731286428 c:\users\hello\desktop\ict283_assignment2_jeremy_chong_35467952\ict283_assignment2\assignment2\map.h
+	<map>
+
+1731286427 c:\users\hello\desktop\ict283_assignment2_jeremy_chong_35467952\ict283_assignment2\assignment2\bst.h
+	<iostream>
+
+1731286428 source:c:\users\hello\desktop\ict283_assignment2_jeremy_chong_35467952\ict283_assignment2\assignment2\weatherutilities.cpp
+	"WeatherUtilities.h"
+
+1741592568 source:e:\murdoch university\y2_s1\ict283\project\copy\assignment2 - 88%\date.cpp
+	"Date.h"
+
+1741592568 e:\murdoch university\y2_s1\ict283\project\copy\assignment2 - 88%\date.h
+	<iostream>
+	<string>
+
+1741592568 source:e:\murdoch university\y2_s1\ict283\project\copy\assignment2 - 88%\main.cpp
+	"WeatherMenu.h"
+
+1741592569 e:\murdoch university\y2_s1\ict283\project\copy\assignment2 - 88%\weathermenu.h
+	"WeatherUtilities.h"
+	<iostream>
+	<iomanip>
+	<fstream>
+	<string>
+
+1741592569 e:\murdoch university\y2_s1\ict283\project\copy\assignment2 - 88%\weatherutilities.h
+	"WeatherData.h"
+	"Vector.h"
+	"Map.h"
+	"Bst.h"
+	<fstream>
+	<sstream>
+	<cmath>
+	<string>
+
+1741592569 e:\murdoch university\y2_s1\ict283\project\copy\assignment2 - 88%\weatherdata.h
+	"Date.h"
+	"Time.h"
+	"Vector.h"
+
+1741592568 e:\murdoch university\y2_s1\ict283\project\copy\assignment2 - 88%\time.h
+	<iostream>
+	<string>
+	<iomanip>
+
+1741592568 e:\murdoch university\y2_s1\ict283\project\copy\assignment2 - 88%\vector.h
+	<vector>
+
+1741592568 e:\murdoch university\y2_s1\ict283\project\copy\assignment2 - 88%\map.h
+	<map>
+
+1741592568 e:\murdoch university\y2_s1\ict283\project\copy\assignment2 - 88%\bst.h
+	<iostream>
+
+1741592568 source:e:\murdoch university\y2_s1\ict283\project\copy\assignment2 - 88%\time.cpp
+	"Time.h"
+
+1741592569 source:e:\murdoch university\y2_s1\ict283\project\copy\assignment2 - 88%\weatherdata.cpp
+	"WeatherData.h"
+
+1741592569 source:e:\murdoch university\y2_s1\ict283\project\copy\assignment2 - 88%\weathermenu.cpp
+	"WeatherMenu.h"
+
+1741592569 source:e:\murdoch university\y2_s1\ict283\project\copy\assignment2 - 88%\weatherutilities.cpp
+	"WeatherUtilities.h"
+
+1743633475 source:e:\murdoch university\y2_s1\ict283\project\ict283_asignment2_nirmal_paul_35042739\date.cpp
+	"Date.h"
+
+1743633475 e:\murdoch university\y2_s1\ict283\project\ict283_asignment2_nirmal_paul_35042739\date.h
+	<iostream>
+	<string>
+
+1743672180 source:e:\murdoch university\y2_s1\ict283\project\ict283_asignment2_nirmal_paul_35042739\main.cpp
+	"WeatherMenu.h"
+
+1743633475 e:\murdoch university\y2_s1\ict283\project\ict283_asignment2_nirmal_paul_35042739\weathermenu.h
+	"WeatherUtilities.h"
+	<iostream>
+	<iomanip>
+	<fstream>
+	<string>
+
+1743633475 e:\murdoch university\y2_s1\ict283\project\ict283_asignment2_nirmal_paul_35042739\weatherutilities.h
+	"WeatherData.h"
+	"Vector.h"
+	"Map.h"
+	"Bst.h"
+	<fstream>
+	<sstream>
+	<cmath>
+	<string>
+
+1743633475 e:\murdoch university\y2_s1\ict283\project\ict283_asignment2_nirmal_paul_35042739\weatherdata.h
+	"Date.h"
+	"Time.h"
+	"Vector.h"
+
+1743633475 e:\murdoch university\y2_s1\ict283\project\ict283_asignment2_nirmal_paul_35042739\time.h
+	<iostream>
+	<string>
+	<iomanip>
+
+1743633475 e:\murdoch university\y2_s1\ict283\project\ict283_asignment2_nirmal_paul_35042739\vector.h
+	<vector>
+
+1743633475 e:\murdoch university\y2_s1\ict283\project\ict283_asignment2_nirmal_paul_35042739\map.h
+	<map>
+
+1743633475 e:\murdoch university\y2_s1\ict283\project\ict283_asignment2_nirmal_paul_35042739\bst.h
+	<iostream>
+
+1743633475 source:e:\murdoch university\y2_s1\ict283\project\ict283_asignment2_nirmal_paul_35042739\time.cpp
+	"Time.h"
+
+1743633475 source:e:\murdoch university\y2_s1\ict283\project\ict283_asignment2_nirmal_paul_35042739\weatherdata.cpp
+	"WeatherData.h"
+
+1743633475 source:e:\murdoch university\y2_s1\ict283\project\ict283_asignment2_nirmal_paul_35042739\weatherutilities.cpp
+	"WeatherUtilities.h"
+
+1743677927 source:e:\murdoch university\y2_s1\ict283\project\ict283_asignment2_nirmal_paul_35042739\weathermenu.cpp
+	"WeatherMenu.h"
+
+1743633475 source:e:\murdoch university\y3_s1\ict283_v2\project_2\ict283_asignment2_nirmal_paul_35042739\time.cpp
+	"Time.h"
+
+1763295094 e:\murdoch university\y3_s1\ict283_v2\project_2\ict283_asignment2_nirmal_paul_35042739\time.h
+	<iostream>
+	<string>
+	<iomanip>
+
+1763295094 source:e:\murdoch university\y3_s1\ict283_v2\project_2\ict283_asignment2_nirmal_paul_35042739\date.cpp
+	"Date.h"
+
+1763295094 e:\murdoch university\y3_s1\ict283_v2\project_2\ict283_asignment2_nirmal_paul_35042739\date.h
+	<iostream>
+	<string>
+
+1763295094 source:e:\murdoch university\y3_s1\ict283_v2\project_2\ict283_asignment2_nirmal_paul_35042739\weatherdata.cpp
+	"WeatherData.h"
+
+1763295094 e:\murdoch university\y3_s1\ict283_v2\project_2\ict283_asignment2_nirmal_paul_35042739\weatherdata.h
+	"Date.h"
+	"Time.h"
+	"Vector.h"
+
+1763295094 e:\murdoch university\y3_s1\ict283_v2\project_2\ict283_asignment2_nirmal_paul_35042739\vector.h
+	<vector>
+
+1763295094 source:e:\murdoch university\y3_s1\ict283_v2\project_2\ict283_asignment2_nirmal_paul_35042739\weathermenu.cpp
+	"WeatherMenu.h"
+
+1763295094 e:\murdoch university\y3_s1\ict283_v2\project_2\ict283_asignment2_nirmal_paul_35042739\weathermenu.h
+	"WeatherUtilities.h"
+	<iostream>
+	<iomanip>
+	<fstream>
+	<string>
+
+1763295094 e:\murdoch university\y3_s1\ict283_v2\project_2\ict283_asignment2_nirmal_paul_35042739\weatherutilities.h
+	"WeatherData.h"
+	"Vector.h"
+	"Map.h"
+	"Bst.h"
+	<fstream>
+	<sstream>
+	<cmath>
+	<string>
+
+1763295094 e:\murdoch university\y3_s1\ict283_v2\project_2\ict283_asignment2_nirmal_paul_35042739\map.h
+	<map>
+
+1763295094 e:\murdoch university\y3_s1\ict283_v2\project_2\ict283_asignment2_nirmal_paul_35042739\bst.h
+	<iostream>
+
+1763295094 source:e:\murdoch university\y3_s1\ict283_v2\project_2\ict283_asignment2_nirmal_paul_35042739\weatherutilities.cpp
+	"WeatherUtilities.h"
+
